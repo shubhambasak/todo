@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CS50 To-Do List</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <main class="container" id="appContainer">
+        <h1 class="title">CS50 To-Do List</h1>
+
+        <div class="top-row">
+          <label class="mode-toggle">
+            <input id="modeToggle" type="checkbox" />
+            <span class="slider"></span>
+          </label>
+          <span id="modeLabel">Dark Mode</span>
+        </div>
+
+        <div class="input-section">
+          <input
+            id="taskInput"
+            type="text"
+            placeholder="Add a task..."
+            autocomplete="off"
+          />
+          <button id="addBtn">Add</button>
+        </div>
+
+        <ul id="taskList" class="task-list" aria-live="polite"></ul>
+
+        <div class="filter-section">
+          <button data-filter="all" class="filter-btn">All</button>
+          <button data-filter="active" class="filter-btn">Active</button>
+          <button data-filter="completed" class="filter-btn">Completed</button>
+        </div>
+      </main>
+    </div> 
+
+    <script src="script.js"></script>
+  </body>
+</html>
